@@ -24,10 +24,13 @@ Lidless Labs develops tools for security operations, threat intelligence, networ
 - [maltego-mcp](https://github.com/lidless-labs/maltego-mcp): MCP server for building Maltego graphs and enriching indicators with RDAP, DNS, and certificate transparency lookups.
 - [vervet](https://github.com/lidless-labs/vervet): Threat hunting workbench that scores hosts from Zeek and Suricata logs and saves findings to cases.
 
+## Automation
+
+- [n8nctrl](https://github.com/lidless-labs/n8nctrl): CLI and MCP adapter for inspecting and validating n8n workflows and reviewing executions.
+
 ## Network
 
 - [librenmsctrl](https://github.com/lidless-labs/librenmsctrl): CLI and MCP adapter for inspecting LibreNMS devices, ports, alerts, and logs.
-- [n8nctrl](https://github.com/lidless-labs/n8nctrl): CLI and MCP adapter for inspecting and validating n8n workflows and reviewing executions.
 - [watchtower](https://github.com/lidless-labs/watchtower): Dashboard for LibreNMS device health, interface traffic, topology, and alerts, with optional Proxmox monitoring.
 - [cutsheet](https://github.com/lidless-labs/cutsheet): Records network device configurations in Git and flags risky changes.
 - [eero-cli](https://github.com/lidless-labs/eero-cli): CLI for listing eero devices and profiles and changing device nicknames and profile settings.
